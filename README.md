@@ -1,5 +1,7 @@
 # Papertrail · PDF chat
 
+> **Looking for the current implementation?** See the [original Papertrail repository](https://github.com/Abu-Sarfaraz/RAG-Based-Pdf-to-query-using-FastAPI-and-LangChain), including its [October 17 validation report](https://github.com/Abu-Sarfaraz/RAG-Based-Pdf-to-query-using-FastAPI-and-LangChain/blob/main/docs/VALIDATION.md). This fork retains its own implementation and CI history; the instructions below apply to this fork.
+
 Attach a PDF and ask your first question in the same message. Papertrail prepares the document automatically, streams an answer with page references, and saves the conversation for follow-up questions.
 
 - A document library and conversation history restored automatically in the same browser.
